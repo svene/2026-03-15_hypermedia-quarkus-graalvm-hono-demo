@@ -25,7 +25,7 @@ on the result yields the HTML. There is no `hono/jsx`, no `renderToString`, no v
 project-root/
 ├── pom.xml                    # Quarkus 3.32.4, GraalVM polyglot/js 25.0.2, typescript-generator, gmavenplus
 ├── package.json               # esbuild + hono (only)
-├── tsconfig.json              # { "strict": true }  — no jsx settings
+├── tsconfig.json              # strict + moduleResolution "bundler" (hono 5 needs it) — no jsx settings
 ├── watch.ts                   # Bun watcher: re-bundles ssr.js on any .ts change under src/main/java
 ├── src/main/java/dev/svenehrke/demo/
 │   ├── core/
